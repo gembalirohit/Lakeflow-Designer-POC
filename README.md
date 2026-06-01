@@ -104,4 +104,5 @@ This solution demonstrates how Databricks Lakeflow Designer can be used to build
 * Enable AI-driven insights through sentiment analysis
 * Deliver curated data products for dashboards and reporting
 
-The POC highlights the effectiveness of Lakeflow Designer in rapidly developing modern data engineering workflows with minimal code while maintaining scalability, flexibility, and ease of maintenance.
+### **Author**
+### **Rohit Gembali**
